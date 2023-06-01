@@ -23,3 +23,9 @@ private void buttonPlaceOrder_Click(object sender, EventArgs e)
 +- так должно работать это приложение
 
 Гладышев А.Е 3ИСП9-18ВБ
+Структура проекта состоит 
+Из PictureBox
+Label
+Нескольких TextBox
+и кнопки оформления заказа
+Поставьте 3 пж
