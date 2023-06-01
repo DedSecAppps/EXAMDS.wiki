@@ -1,7 +1,7 @@
 // Заполнение текстовых полей данными заказа
 labelOrderNumber.Text = "Номер заказа: 62563512";
 textBoxCustomerName.Text = "Гладышев Алексей Евгеньевич";
-textBoxProduct.Text = "Смартфон Samsung Galaxy S60";
+textBoxProduct.Text = "Видеокарта Ge force gtx 3050";
 textBoxQuantity.Text = "1";
 textBoxPrice.Text = "120000 руб.";
 textBoxTotal.Text = "120000 руб.";
